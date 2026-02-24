@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vegitables =["onion", "patoto"];
+        vegitables.push("tamoto");
+        console.log(vegitables);
+
+   let colors =["pink","yellow", "purpul"];
+   colors.pop();
+   console.log(colors);
+
+   let student =["ayan","bacha","azlan","ibrahim","anabiya","hareem"];
+   console.log(student.length);
+
+   let numbers=[2,4,6,8];
+   let doubled =numbers.map((num) => num *2);
+   console.log(doubled);
+
+   let nums =[1,2,3,4,5,6];
+   let evens = nums.filter((num) => num % 2===0);
+    console.log(evens);
+
+    let marks =[10,25,30,15];
+    let result =marks.find((num) => num >20);
+    console.log(result);
+
+
+    let users = [
+    { id:1, name: "ayan", active: true },
+   { id:2, name: "anabiya", active : false},
+   { id:3, name: "ali", active : true},
+    ];
+    let activeUsers = users.filter((user) => {return user.active === true;
+    })
+console.log(activeUsers);
+</script>
+</body>
+</html>
